@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Një dhuratë për Elvisin ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- FAQJA E PARË -->
+<section class="page active" id="page1">
+    <div class="card">
+        <div class="gift">🎁</div>
+        <h1>Një dhuratë për ty, Elvis!</h1>
+
+        <p>
+            Kjo dhuratë është për ty.
+            Shpresoj të të pëlqejë kjo dhuratë!
+        </p>
+
+        <div class="divider"></div>
+
+        <h2>🎄 Gëzuar Vitin e Ri! 🎄</h2>
+
+        <p>
+            Me rast festash të uroj një vit me sa më shumë
+            punë, suksese, lumturi dhe plot gjëra të bukura.
+            E di vetë ti... 😉
+        </p>
+
+        <p>Uroj të kesh vetëm të mira në jetë! ❤️</p>
+
+        <button onclick="goToPage(2)">
+            Hape dhuratën 💌
+        </button>
+
+        <div class="footer">Një surprizë nga Geni ❤️</div>
+    </div>
+</section>
+
+<!-- FAQJA E DYTË: ZARFI -->
+<section class="page" id="page2">
+    <div class="card">
+        <h1>Një letër për ty 💌</h1>
+
+        <p>Kliko mbi zarfin për të zbuluar mesazhin!</p>
+
+        <div class="envelope" onclick="openEnvelope()">
+            <div class="flap"></div>
+            <div class="letter-icon">💌</div>
+        </div>
+
+        <p id="hint">Hape letrën, Elvis! 👀</p>
+
+        <div id="letterContent" class="hidden">
+            <div class="divider"></div>
+
+            <h2>I dashur Elvis...</h2>
+
+            <p class="funny">
+                Je i bukur, por pak gejush! 😂❤️
+            </p>
+
+            <p>Mos u mërzit, është kompliment! 😉</p>
+
+            <button onclick="goToPage(3)">
+                Vazhdo 👉
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- FAQJA E TRETË: PYETJA -->
+<section class="page" id="page3">
+    <div class="card">
+        <div class="gift">🤔</div>
+
+        <h1>Një pyetje për ty!</h1>
+
+        <h2>A je tapshum? 😂</h2>
+
+        <p>Mendoje mirë përgjigjen...</p>
+
+        <div class="answers">
+            <button id="yesBtn" onclick="goToPage(4)">
+                PO 😎
+            </button>
+
+            <button id="noBtn">
+                JO 🙄
+            </button>
+        </div>
+
+        <p class="small">
+            Kujdes se butoni JO ka frikë! 😂
+        </p>
+    </div>
+</section>
+
+<!-- FAQJA E FUNDIT -->
+<section class="page" id="page4">
+    <div class="card final">
+        <div class="gift">🥳❤️</div>
+
+        <h1>Surpriza përfundoi!</h1>
+
+        <p>
+            Shpresoj që kjo dhuratë të të ketë pëlqyer!
+        </p>
+
+        <h2>
+            Por ti do të mbetesh një gejush i përhershëm! 😂
+        </h2>
+
+        <div class="big-heart">❤️</div>
+
+        <p class="signature">
+            Me respekt,<br>
+            Geni 😎
+        </p>
+
+        <button onclick="location.reload()">
+            Shikoje përsëri 🔄
+        </button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
